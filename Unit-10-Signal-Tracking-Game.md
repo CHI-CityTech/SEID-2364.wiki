@@ -4,6 +4,15 @@ This page is the home of the Unit 10 activity.
 
 Students will use this space to trace how a signal moves through a mediated system, how it changes across spaces, and how trust shifts as transformations accumulate.
 
+The activity has two parts:
+
+- the game system
+- the game content
+
+The game system is the structure of the exercise: nodes, actors, signal cards, page links, and movement rules.
+
+The game content is the specific case students will move through in a given run.
+
 ## What This Activity Is
 
 The Signal Tracking Game is an asynchronous collaborative exercise built around:
@@ -12,6 +21,8 @@ The Signal Tracking Game is an asynchronous collaborative exercise built around:
 - reference actor pages
 - student-created signal cards
 - linked movement through a mediation pathway
+
+The system is designed so that the underlying structure can stay stable while different content sets are tested over time.
 
 ## How Students Will Work
 
@@ -32,7 +43,9 @@ Core pages, node pages, and student instructions will be added here before the u
 
 ## Planned Use Case
 
-The first version is currently being designed around a lending or loan-decision pathway.
+The first pilot version will use a lending or loan-decision pathway.
+
+This pilot content gives the class a concrete way to test the game structure before the activity is adapted to other domains.
 
 ## Direct Access
 
