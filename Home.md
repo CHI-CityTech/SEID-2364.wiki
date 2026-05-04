@@ -9,7 +9,7 @@ This wiki is a living companion to the [course repository](https://github.com/CH
 
 | Section | Description |
 |---------|-------------|
-| [Assignments](Assignments) | All assignments with links and status |
+| [Assignments](https://github.com/CHI-CityTech/SEID-2364/tree/main/assignments) | All assignments in the course repository |
 | [Course Units](Course-Units) | Unit-by-unit topics and key themes |
 | [Unit 10 — Signal Tracking Game](Unit-10-Signal-Tracking-Game) | Asynchronous collaborative activity (Unit 10) |
 | [Key Concepts](Key-Concepts) | Glossary of course frameworks and terms |
