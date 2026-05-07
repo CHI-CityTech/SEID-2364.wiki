@@ -39,7 +39,7 @@ Choose one of these and copy it into your own signal page:
 - [Starter C - Model and Risk Entry](U10SG-Signal-Template-Starter-C-Model-Risk)
 - [Starter D - Human Judgment Entry](U10SG-Signal-Template-Starter-D-Human-Judgment)
 
-Reference blank template (optional): [Signal Record Template](https://github.com/CHI-CityTech/SEID-2364/blob/main/resources/week-10/10-03-signal_card_template.md)
+Reference blank template (optional, canonical for future games): [Signal Record Template](https://github.com/CHI-CityTech/SEID-2364/blob/main/resources/week-10/10-03-signal_card_template.md)
 
 ## Allowable Actions (Per Turn)
 
