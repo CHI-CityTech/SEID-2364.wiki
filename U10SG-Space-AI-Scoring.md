@@ -13,6 +13,14 @@ This space is the automated scoring environment where structured application dat
 
 Automated risk estimation from structured application features.
 
+## Space Location and Components
+
+- Space context: virtual-computational scoring environment plus institutional policy layer
+- Core components:
+	- feature pipeline and model input set
+	- scoring model and threshold rules
+	- score output channel and explanation artifact (if available)
+
 ## Accepted Signal Forms
 
 - tabular feature vectors
@@ -67,8 +75,14 @@ Variable. High internal telemetry; low external transparency.
 
 ## Next Spaces
 
-- [Node-Lending-Officer](U10SG-Space-Lending-Officer)
-- [Node-Decision](U10SG-Space-Decision) for an automated path
+- [Space-Lending-Officer](U10SG-Space-Lending-Officer)
+- [Space-Decision](U10SG-Space-Decision) for an automated path
+
+## Decision-Based Connection Types
+
+- Proceed (automated): score clears policy threshold and moves to [Space-Decision](U10SG-Space-Decision)
+- Escalate (human review): uncertainty or policy trigger routes to [Space-Lending-Officer](U10SG-Space-Lending-Officer)
+- Loop (data quality): missing or conflicting features return to [Space-Application-Form](U10SG-Space-Application-Form)
 
 ## Observed Patterns (Student Contributions)
 

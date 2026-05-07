@@ -45,8 +45,8 @@ Case-level visibility higher than applicant, lower than full system owner.
 
 ## Related Spaces
 
-- [Node-Lending-Officer](U10SG-Space-Lending-Officer)
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Lending-Officer](U10SG-Space-Lending-Officer)
+- [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Influence Patterns (Student Contributions)
 

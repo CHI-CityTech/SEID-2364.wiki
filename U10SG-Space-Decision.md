@@ -13,6 +13,14 @@ This space is the formal outcome communication environment where institutional j
 
 Formal institutional outcome communication to applicant.
 
+## Space Location and Components
+
+- Space context: institutional communication channel bridging internal workflow and external recipient
+- Core components:
+	- decision code and outcome template
+	- reason-language generator or policy text
+	- outbound delivery channel and timestamp record
+
 ## Accepted Signal Forms
 
 - final decision code
@@ -67,7 +75,13 @@ High for outcome, low for full process provenance.
 
 ## Next Spaces
 
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Appeal](U10SG-Space-Appeal)
+
+## Decision-Based Connection Types
+
+- Terminate: outcome is accepted and pathway closes in [Space-Decision](U10SG-Space-Decision)
+- Branch: contested outcome routes to [Space-Appeal](U10SG-Space-Appeal)
+- Loop: conditional outcome requiring updates returns to [Space-Application-Form](U10SG-Space-Application-Form)
 
 ## Observed Patterns (Student Contributions)
 

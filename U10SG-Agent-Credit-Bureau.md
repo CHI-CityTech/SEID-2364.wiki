@@ -44,7 +44,7 @@ Strong record-level observability, limited visibility into lender-specific model
 
 ## Related Spaces
 
-- [Node-AI-Scoring](U10SG-Space-AI-Scoring)
+- [Space-AI-Scoring](U10SG-Space-AI-Scoring)
 
 ## Observed Influence Patterns (Student Contributions)
 

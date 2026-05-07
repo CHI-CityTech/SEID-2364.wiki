@@ -45,10 +45,10 @@ Macro-level observability generally higher than case-level immediacy.
 
 ## Related Spaces
 
-- [Node-Application-Form](U10SG-Space-Application-Form)
-- [Node-AI-Scoring](U10SG-Space-AI-Scoring)
-- [Node-Decision](U10SG-Space-Decision)
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Application-Form](U10SG-Space-Application-Form)
+- [Space-AI-Scoring](U10SG-Space-AI-Scoring)
+- [Space-Decision](U10SG-Space-Decision)
+- [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Influence Patterns (Student Contributions)
 

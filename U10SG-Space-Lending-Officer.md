@@ -13,6 +13,14 @@ This space is the human review environment where model outputs are interpreted a
 
 Human decision review combining model output and contextual judgment.
 
+## Space Location and Components
+
+- Space context: hybrid institutional workspace (virtual case tools plus human deliberation practices)
+- Core components:
+	- case dashboard with model outputs
+	- officer notes and exception workflow
+	- policy references and escalation path
+
 ## Accepted Signal Forms
 
 - model score
@@ -67,8 +75,14 @@ Medium. Internal notes may be visible internally, limited externally.
 
 ## Next Spaces
 
-- [Node-Decision](U10SG-Space-Decision)
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Decision](U10SG-Space-Decision)
+- [Space-Appeal](U10SG-Space-Appeal)
+
+## Decision-Based Connection Types
+
+- Proceed: officer recommendation finalizes in [Space-Decision](U10SG-Space-Decision)
+- Loop: additional documentation request returns to [Space-Application-Form](U10SG-Space-Application-Form)
+- Branch: contested interpretation can open an early contestation path toward [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Patterns (Student Contributions)
 

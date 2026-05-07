@@ -13,6 +13,14 @@ This space is the applicant's internal and preparatory framing space before form
 
 Applicant assembles self-representation before formal submission.
 
+## Space Location and Components
+
+- Space context: primarily conceptual and personal-preparatory, with light virtual support
+- Core components:
+	- applicant memory and self-narrative
+	- informal planning artifacts (notes, drafts, checklists)
+	- expectations about institutional criteria
+
 ## Accepted Signal Forms
 
 - personal narrative
@@ -65,7 +73,13 @@ Low institutional observability.
 
 ## Next Spaces
 
-- [Node-Application-Form](U10SG-Space-Application-Form)
+- [Space-Application-Form](U10SG-Space-Application-Form)
+
+## Decision-Based Connection Types
+
+- Proceed: applicant commits to a disclosure strategy and moves to [Space-Application-Form](U10SG-Space-Application-Form)
+- Loop: applicant revises framing and stays in [Space-Applicant-Concept](U10SG-Space-Applicant-Concept)
+- Branch: applicant develops alternate disclosure narratives before proceeding
 
 ## Observed Patterns (Student Contributions)
 

@@ -45,10 +45,10 @@ High visibility of own context; low visibility into institutional modeling.
 
 ## Related Spaces
 
-- [Node-Applicant-Concept](U10SG-Space-Applicant-Concept)
-- [Node-Application-Form](U10SG-Space-Application-Form)
-- [Node-Decision](U10SG-Space-Decision)
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Applicant-Concept](U10SG-Space-Applicant-Concept)
+- [Space-Application-Form](U10SG-Space-Application-Form)
+- [Space-Decision](U10SG-Space-Decision)
+- [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Influence Patterns (Student Contributions)
 

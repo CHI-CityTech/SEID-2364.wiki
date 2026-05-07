@@ -45,11 +45,11 @@ High internal observability, especially at aggregate level.
 
 ## Related Spaces
 
-- [Node-Application-Form](U10SG-Space-Application-Form)
-- [Node-AI-Scoring](U10SG-Space-AI-Scoring)
-- [Node-Lending-Officer](U10SG-Space-Lending-Officer)
-- [Node-Decision](U10SG-Space-Decision)
-- [Node-Appeal](U10SG-Space-Appeal)
+- [Space-Application-Form](U10SG-Space-Application-Form)
+- [Space-AI-Scoring](U10SG-Space-AI-Scoring)
+- [Space-Lending-Officer](U10SG-Space-Lending-Officer)
+- [Space-Decision](U10SG-Space-Decision)
+- [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Influence Patterns (Student Contributions)
 

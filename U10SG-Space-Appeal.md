@@ -13,6 +13,14 @@ This optional branch is the post-decision contestation space where new evidence 
 
 Post-decision pathway for contesting or re-evaluating outcomes.
 
+## Space Location and Components
+
+- Space context: hybrid institutional and procedural contestation environment
+- Core components:
+	- appeal intake channel and deadline controls
+	- evidence submission and review workflow
+	- adjudication and outcome update mechanism
+
 ## Accepted Signal Forms
 
 - applicant rebuttal
@@ -67,7 +75,13 @@ Medium; process visibility varies by institution.
 
 ## Next Spaces
 
-- [Node-Decision](U10SG-Space-Decision)
+- [Space-Decision](U10SG-Space-Decision)
+
+## Decision-Based Connection Types
+
+- Proceed: appeal adjudication returns to [Space-Decision](U10SG-Space-Decision) with updated reasoning
+- Loop: insufficient evidence routes back to [Space-Application-Form](U10SG-Space-Application-Form)
+- Terminate: appeal is withdrawn or deadline expires and pathway closes in [Space-Appeal](U10SG-Space-Appeal)
 
 ## Observed Patterns (Student Contributions)
 

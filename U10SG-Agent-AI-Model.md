@@ -43,8 +43,8 @@ Potentially high internal telemetry; externally constrained interpretability.
 
 ## Related Spaces
 
-- [Node-AI-Scoring](U10SG-Space-AI-Scoring)
-- [Node-Lending-Officer](U10SG-Space-Lending-Officer)
+- [Space-AI-Scoring](U10SG-Space-AI-Scoring)
+- [Space-Lending-Officer](U10SG-Space-Lending-Officer)
 
 ## Observed Influence Patterns (Student Contributions)
 

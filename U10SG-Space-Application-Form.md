@@ -13,6 +13,14 @@ This space is the institutional interface where applicant context is converted i
 
 Institutional interface where applicant data is encoded into required schema.
 
+## Space Location and Components
+
+- Space context: virtual platform interface governed by institutional policy and compliance constraints
+- Core components:
+	- application UI and validation logic
+	- required/optional field schema
+	- document upload and verification pipeline
+
 ## Accepted Signal Forms
 
 - text fields
@@ -67,7 +75,13 @@ Medium. Applicant sees interface, not downstream feature engineering.
 
 ## Next Spaces
 
-- [Node-AI-Scoring](U10SG-Space-AI-Scoring)
+- [Space-AI-Scoring](U10SG-Space-AI-Scoring)
+
+## Decision-Based Connection Types
+
+- Proceed: validated submission moves to [Space-AI-Scoring](U10SG-Space-AI-Scoring)
+- Loop: incomplete or inconsistent fields return to [Space-Application-Form](U10SG-Space-Application-Form)
+- Escalate: exception review request routes to [Space-Lending-Officer](U10SG-Space-Lending-Officer)
 
 ## Observed Patterns (Student Contributions)
 
