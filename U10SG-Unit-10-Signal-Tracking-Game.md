@@ -25,7 +25,7 @@ Before the first turn:
 
 1. Choose your pathway entry Space from the Pilot Pathway or Suggested Routes.
 2. Choose one prepopulated starter signal card from the list below.
-3. Clone the starter content into a new wiki page and rename it using: `Signal-[StudentName]-Loan-[SignalID]`.
+3. Clone the starter content into a new wiki page and rename it using: `U10SG-Signal-[StudentName]-Loan-[SignalID]`.
 4. Keep the selected start conditions unless your instructor tells you to change them.
 5. Post your starting position in Discussion Board 2 so peers can track your run.
 6. Begin with one turn per day (default cadence) unless the instructor sets a different window.
@@ -121,7 +121,7 @@ You can stay in one lens or branch across lenses. Both are valid if your transit
 
 1. Start from this page.
 2. Choose one prepopulated starter signal card.
-3. Create one wiki page named `Signal-[StudentName]-Loan-[SignalID]`.
+3. Create one wiki page named `U10SG-Signal-[StudentName]-Loan-[SignalID]`.
 4. Paste in the selected starter content.
 5. Enter your first space card.
 6. Add transition entries as the signal moves.

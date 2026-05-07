@@ -9,7 +9,7 @@
 
 Use this prepopulated starter by copying its content into your own page and renaming to:
 
-`Signal-[StudentName]-Loan-[SignalID]`
+`U10SG-Signal-[StudentName]-Loan-[SignalID]`
 
 ## Start Conditions
 
