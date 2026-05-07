@@ -13,6 +13,23 @@ This space is the automated scoring environment where structured application dat
 
 Automated risk estimation from structured application features.
 
+## Narrative Mediation Description
+
+This Space converts prior representations into machine-readable risk judgments. Multiple signals converge here: applicant-provided data, bureau data, institutional thresholds, and model behavior. The scoring outcome is not merely a technical output; it is a mediated policy decision point that can reweight opportunities, trigger human review, or close pathways before the applicant sees why.
+
+## Signal Layers in This Space
+
+- Applicant signal: structured application and declared attributes
+- Evaluator/institution signal: threshold policy, routing logic, risk appetite
+- Compliance/audit signal: model governance logs, monitoring artifacts, and review triggers
+
+## Space Medium Variants
+
+- In-house model service
+- Vendor API scoring service
+- Batch scoring pipeline
+- Hybrid scoring with manual exception flags
+
 ## Space Location and Components
 
 - Space context: virtual-computational scoring environment plus institutional policy layer
@@ -48,6 +65,14 @@ Institution defines model use and cutoffs; model executes scoring logic.
 ## Observability
 
 Variable. High internal telemetry; low external transparency.
+
+## Baseline EDOCA Profile (Space-Level)
+
+- Energy: Low to Moderate per case (high system energy in aggregate)
+- Distortion: Moderate to High (proxy effects, data quality, model bias)
+- Observability: Internally high, externally constrained
+- Control: Institution and model pipeline operators
+- Authority: Institutional policy with technical delegation to model logic
 
 ## Relevant Agents
 

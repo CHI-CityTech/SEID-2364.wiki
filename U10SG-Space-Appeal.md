@@ -13,6 +13,23 @@ This optional branch is the post-decision contestation space where new evidence 
 
 Post-decision pathway for contesting or re-evaluating outcomes.
 
+## Narrative Mediation Description
+
+This Space reopens a pathway that appeared closed and makes procedural justice itself part of mediation. New evidence, reframed narratives, and interpretation challenges can alter prior outcomes, but only within bounded timelines and institutional procedures. Appeal therefore tests whether the system can absorb correction without reproducing the same opacity and authority asymmetries that generated the original dispute.
+
+## Signal Layers in This Space
+
+- Applicant signal: rebuttal, supplementary context, and correction claims
+- Evaluator/institution signal: reconsideration criteria, adjudication rationale, and procedural disposition
+- Compliance/audit signal: appeal logs, deadline compliance, and review traceability
+
+## Space Medium Variants
+
+- Digital appeal portal
+- Written appeal letter workflow
+- Ombudsperson-supported review
+- Regulator-linked complaint escalation
+
 ## Space Location and Components
 
 - Space context: hybrid institutional and procedural contestation environment
@@ -48,6 +65,14 @@ Institution may uphold, modify, or reverse prior decision.
 ## Observability
 
 Medium; process visibility varies by institution.
+
+## Baseline EDOCA Profile (Space-Level)
+
+- Energy: High for applicants, moderate for institutions
+- Distortion: Moderate (procedural framing can narrow substantive claims)
+- Observability: Variable and often asymmetric
+- Control: Institution-dominant over procedural flow
+- Authority: Institutional adjudication under potential external oversight
 
 ## Relevant Agents
 

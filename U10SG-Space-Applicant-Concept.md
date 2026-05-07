@@ -13,6 +13,23 @@ This space is the applicant's internal and preparatory framing space before form
 
 Applicant assembles self-representation before formal submission.
 
+## Narrative Mediation Description
+
+This Space is a pre-institutional meaning-construction zone where the applicant decides what their situation means before any formal encoding occurs. The signal is still fluid: goals, risks, fears, and anticipated judgment all influence what is emphasized or withheld. This is where later distortion can originate, not because of malice, but because uncertainty and anticipated authority pressure already shape the message.
+
+## Signal Layers in This Space
+
+- Applicant signal: narrative identity, needs, and disclosure strategy
+- Anticipated evaluator signal: expected criteria and likely interpretation
+- Compliance/audit signal: perceived documentation burden and proof expectations
+
+## Space Medium Variants
+
+- Private reflection and notes
+- Family/peer consultation
+- Advisor-assisted preparation
+- Pre-application worksheets or checklists
+
 ## Space Location and Components
 
 - Space context: primarily conceptual and personal-preparatory, with light virtual support
@@ -48,6 +65,14 @@ Applicant controls initial framing and disclosure choices.
 ## Observability
 
 Low institutional observability.
+
+## Baseline EDOCA Profile (Space-Level)
+
+- Energy: Moderate (cognitive and emotional preparation)
+- Distortion: Moderate (self-editing and uncertainty effects)
+- Observability: Low external, high self-observability
+- Control: Applicant-dominant at this stage
+- Authority: Mostly internal, shaped by anticipated institutional authority
 
 ## Relevant Agents
 

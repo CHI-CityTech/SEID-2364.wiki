@@ -13,6 +13,23 @@ This space is the human review environment where model outputs are interpreted a
 
 Human decision review combining model output and contextual judgment.
 
+## Narrative Mediation Description
+
+This Space is where machine output, policy constraints, and human interpretation collide. The officer does not simply receive a score; they receive a structured signal with ambiguity, institutional pressure, and accountability risk. Decisions here can either reduce distortion through contextual correction or amplify it through time pressure, bias, and uneven override practices.
+
+## Signal Layers in This Space
+
+- Applicant signal: application context and documented evidence
+- Evaluator signal: officer interpretation, notes, and recommendation rationale
+- Compliance/audit signal: exception logs, override traces, and policy adherence records
+
+## Space Medium Variants
+
+- Branch office review workstation
+- Centralized underwriting queue
+- Assisted decision dashboard
+- Supervisor escalation channel
+
 ## Space Location and Components
 
 - Space context: hybrid institutional workspace (virtual case tools plus human deliberation practices)
@@ -48,6 +65,14 @@ Officer may approve, deny, or request additional documentation within policy bou
 ## Observability
 
 Medium. Internal notes may be visible internally, limited externally.
+
+## Baseline EDOCA Profile (Space-Level)
+
+- Energy: Moderate to High (case interpretation and exception handling effort)
+- Distortion: Moderate (automation bias and selective interpretation risk)
+- Observability: Internal medium/high, external low
+- Control: Officer within institutional constraints
+- Authority: Shared (officer discretion under institutional policy authority)
 
 ## Relevant Agents
 

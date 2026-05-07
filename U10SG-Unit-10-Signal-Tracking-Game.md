@@ -86,6 +86,14 @@ These are starter structures for a class-built game system, not final doctrine.
 - Agent cards (`U10SG-Agent-*` pages): who influences transformation and authority conditions
 - Signal record page (`Signal-*`): your one evolving record of transitions and branch decisions
 
+## What Is Pre-Filled vs Student-Authored
+
+- Pre-filled in Space cards: baseline structural descriptions, initial signal layers, and provisional space-level EDOCA profiles.
+- Student-authored during play: transition-level EDOCA, trust updates, branch logic, evidence links, and rule revisions.
+- Discussion Board 2 function: coordinate contested interpretations, propose rule changes, and decide how the game model should evolve.
+
+Space cards are starting maps, not final analyses. They should evolve as signal records and discussion evidence accumulate.
+
 ## Naming Note
 
 In this activity, we treat the transformation environments as Spaces.
@@ -99,10 +107,12 @@ Each card now includes a unique Card ID at the top so students can filter quickl
 As an evolving signal, move from Space to Space and track how much Destination (D) can trust Source (S) based on Vector (V), using:
 
 - SVD descriptions per transition
-- EDOCA at each step (Energy, Distortion, Observability, Control, Authority)
+- transition-level EDOCA at each step (Energy, Distortion, Observability, Control, Authority)
 - temporal mediation notes (delay, persistence, expiration risk, retrieval context)
 - Space state notes at each step (what conditions define the Space right now)
 - decision inventory at each step (what choices are possible here, and by whom)
+
+Detailed EDOCA analysis is performed in the signal record at each transition. Space-card EDOCA is a baseline hypothesis that can be revised as gameplay evidence develops.
 
 ## Analysis Lenses (Multiple Valid Paths)
 
