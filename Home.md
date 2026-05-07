@@ -11,7 +11,7 @@ This wiki is a living companion to the [course repository](https://github.com/CH
 |---------|-------------|
 | [Assignments](https://github.com/CHI-CityTech/SEID-2364/tree/main/assignments) | All assignments in the course repository |
 | [Course Units](Course-Units) | Unit-by-unit topics and key themes |
-| [Unit 10 — Signal Tracking Game](Unit-10-Signal-Tracking-Game) | Exercise home page for the Unit 10 asynchronous activity |
+| [Unit 10 — Signal Tracking Game](U10SG-Unit-10-Signal-Tracking-Game) | Exercise home page for the Unit 10 asynchronous activity |
 | [Key Concepts](Key-Concepts) | Glossary of course frameworks and terms |
 
 ---
@@ -35,7 +35,7 @@ The course uses the **Balanced Blended Space (BBS)** framework and the **EDOCA d
 
 ### 🎮 Unit 10 · Signal Tracking Game _(opens Unit 10)_
 
-An asynchronous collaborative activity in which students track, tag, and annotate signals across a shared mediation network. The [Unit 10 Signal Tracking Game](Unit-10-Signal-Tracking-Game) page is the home of the exercise and can also be shared directly with students when the activity opens.
+An asynchronous collaborative activity in which students track, tag, and annotate signals across a shared mediation network. The [Unit 10 Signal Tracking Game](U10SG-Unit-10-Signal-Tracking-Game) page is the home of the exercise and can also be shared directly with students when the activity opens.
 
 ---
 
