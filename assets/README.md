@@ -2,9 +2,9 @@
 
 This folder stores non-page supporting files for the wiki, such as images and diagrams.
 
-Use relative links from cards, for example:
+Use relative links from pages, for example:
 
-![Signal Flow](assets/images/u10sg/signal-flow-v1.png)
+`![Signal Flow](assets/images/u10sg/your-diagram-v1.png)`
 
 Guidelines:
 - Keep filenames lowercase.
